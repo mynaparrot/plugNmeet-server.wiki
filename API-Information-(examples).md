@@ -21,7 +21,7 @@ You also require to send content type json
 Content-type: application/json
 ```
 
-Default end point will be your Plug-N-Meet Server URL: `https://plugnmeet.example.com`
+Default end point will be your Plug-N-Meet Server URL: `https://plugnmeet.example.com/auth`
 
 ## Create room
 End point: `/room/create`
