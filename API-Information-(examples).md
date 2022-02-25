@@ -10,7 +10,7 @@
 * [Delete recording](#Delete-recording)
 
 ## Introduction
-Plug-N-Meet server accept `json` request. You'll require to send 2 information in header:
+Plug-N-Meet server accept `json` **POST request**. You'll require to send 2 information in header:
 
 ```
 API-KEY: <Plug-N-Meet Server API Key>
