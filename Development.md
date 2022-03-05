@@ -59,7 +59,7 @@ npm install
 # start client
 npm start
 ```
-When the npm will compete to start up, you will be able to access client from: http://localhost:3000/login.html
+When the npm will complete to start up, you will be able to access client from: http://localhost:3000/login.html
 
 ## Recorder
 Open another tab from your terminal & run:
