@@ -71,7 +71,7 @@ cp config_sample.yaml config.yaml
 npm install
 
 # start recorder
-npm start
+npm run dev
 ```
 Now the recorder should be ready for getting signal from `plugNmeet-server`.
 
