@@ -34,6 +34,7 @@ git clone https://github.com/mynaparrot/plugNmeet-recorder recorder
 To start server run following command:
 ```
 # for first time
+cd server
 cp config_sample.yaml config.yaml
 cp livekit_sample.yaml livekit.yaml
 cp docker-compose_sample.yaml docker-compose.yaml
@@ -50,6 +51,7 @@ docker-compose up
 Open another tab from your terminal & run:
 
 ```
+# navigate to client directory that you created above
 cd client
 cp src/assets/config_sample.js src/assets/config.js
 npm install
@@ -63,7 +65,8 @@ When the npm will compete to start up, you will be able to access client from: h
 Open another tab from your terminal & run:
 
 ```
-cd client
+# navigate to recorder directory that you created above
+cd recorder
 cp config_sample.yaml config.yaml
 npm install
 
